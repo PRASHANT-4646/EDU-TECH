@@ -1,3 +1,5 @@
+import React from "react";
+
 interface Plan {
   title: string;
   price: string;
@@ -69,26 +71,36 @@ const PlanCard = ({ plan }: { plan: Plan }) => (
   <div
     className={`flex flex-col justify-between p-8 rounded-2xl shadow-md ${plan.style}`}
   >
-    <h3 className="mb-2 text-lg font-semibold">{plan.title}</h3>
-    <div className="flex items-end mb-4">
+    {/* Title + Highlight */}
+    <div className="flex justify-between items-center mb-4">
+      <h3 className="text-lg font-semibold">{plan.title}</h3>
+
+     
+                                {plan.highlight && <span className="border-2 border-gray-600 rounded-[10px] px-2 py-1 bg-gradient-to-r from-[#DD7DFF] via-[#E1CD86] via-[#8BCB92] via-[#71C2EF] to-[#3BFFFF] bg-clip-text text-transparent font-medium">{plan.highlight}</span>}
+      
+    </div>
+
+    {/* Price */}
+    <div className="flex items-end mb-6">
       <span className="text-4xl font-bold">{plan.price}</span>
       <span className="ml-1 text-sm">{plan.period}</span>
     </div>
-    {plan.highlight && (
-      <span className="inline px-10 py-1 mb-4 text-red-300 bg-black rounded-full">
-        {plan.highlight}
-      </span>
-    )}
+
+    {/* Button */}
     <a
       href="#"
       className={`block w-full py-2 mb-6 text-center font-medium rounded-md ${plan.buttonStyle}`}
     >
       {plan.button}
     </a>
+
+    {/* Features */}
     <ul className="space-y-3 text-sm">
       {plan.features.map((f, i) => (
         <li key={i} className="flex items-center gap-2">
-          <span className="text-white">✓</span>
+          <span className={plan.style.includes("black") ? "text-white" : "text-black"}>
+            ✓
+          </span>
           <span>{f}</span>
         </li>
       ))}
@@ -102,14 +114,19 @@ const Pricing = () => (
       <span className="inline-block px-3 py-1 mb-3 text-sm text-gray-800 bg-white border border-gray-300 rounded-full">
         Boost your productivity
       </span>
-      <h2 className="mb-4 text-4xl font-bold">
-        A more effective way <br />
-        <span className="text-indigo-700">to track progress</span>
-      </h2>
-      <p className="max-w-xl mx-auto text-lg text-gray-600">
-        Effortlessly turn your ideas into a fully functional, responsive, no-code
-        SaaS website in just minutes with the set of free components for Framer.
-      </p>
+   <h2 className="mb-4 text-4xl font-bold">
+  A more effective way <br />
+  <span style={{ color: "#001354" }}>to track progress</span>
+</h2>
+<p
+  className="max-w-xl mx-auto text-lg"
+  style={{ color: "#010D3E", lineHeight: "1.6" }}
+>
+  Effortlessly turn your ideas into a fully functional, <br />
+  responsive, no-code SaaS website in just minutes with <br />
+  the set of free components for Framer.
+</p>
+
     </div>
 
     <div className="grid max-w-6xl grid-cols-1 gap-8 mx-auto md:grid-cols-3 items-end">

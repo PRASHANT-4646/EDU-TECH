@@ -10,7 +10,7 @@ import Testimonials from "@/components/Testtimonials";
 
 export default function Home() {
   return (
-   <div className="pt-[4rem]">
+   <div className="pt-[5rem]">
     <Hero/>
     <LogoTicker></LogoTicker>
     <Product></Product>

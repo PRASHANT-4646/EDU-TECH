@@ -1,31 +1,49 @@
 import Image from "next/image";
-import Emojis from "../assets/emojistar 1.png";
-import Helix from "../assets/helix2 1.png";
+import Emojis from "../public/emojistar 1.png";
+import Helix from "../public/helix2 1.png";
 
 const SignUp = () => {
   return (
-    <div className="relative bg-gradient-to-b from-[#FFFFFF] to-[#D2DCFF] py-20 px-6 flex flex-col items-center text-center overflow-hidden">
-      <div className="absolute left-50 top-5">
-        <Image src={Emojis} width={200} height={200} alt="star image" />
+ <div className="relative w-[1200px] h-[472px] w-full bg-gradient-to-b from-[#FFFFFF] to-[#D2DCFF] flex flex-col items-center justify-center text-center overflow-hidden rounded-xl">
+
+      {/* ⭐ Left Emoji Image */}
+      <div className="absolute -top-[7px] left-[15px]">
+        <Image src={Emojis} width={362} height={362} alt="star image" />
       </div>
-      <div className="absolute right-50 top-10">
-        <Image src={Helix} width={200} height={200} alt="helix image" />
+
+      {/* 🔄 Right Helix Image */}
+      <div className="absolute top-[113px] left-[838px]">
+        <Image src={Helix} width={363} height={363} alt="helix image" />
       </div>
-      <h1 className="text-4xl font-bold mb-4 text-gray-900">
-        Sign up for free today
-      </h1>
-      <p className="text-lg text-gray-600 max-w-xl mb-6">
-        Celebrate the joy of accomplishment with an app designed to track your
-        progress and motivate your efforts.
-      </p>
-      <div className="flex gap-4">
-        <button className="bg-neutral-900 text-white px-6 py-2 rounded-md font-medium hover:bg-neutral-800 transition">
-          Get for free
-        </button>
-        <button className="px-6 py-2 font-medium flex items-center gap-1 text-gray-800 hover:text-black">
-          Learn more →
-        </button>
-      </div>
+
+     {/* Text Content Wrapper */}
+<div className="w-[540px] h-[206px] flex flex-col items-center text-center gap-[40px]">
+  
+ {/* Heading + Paragraph Wrapper */}
+<div className="w-[540px] h-[126px] flex flex-col items-center text-center gap-[20px]">
+  <h1 className="text-[32px] font-bold text-gray-900 leading-tight"   style={{ color: "#001354" }}>
+    Sign up for free today
+  </h1>
+
+  <p className="text-lg text-gray-600 leading-relaxed"   style={{ color: "#101D3E" }}>
+    Celebrate the joy of accomplishment with an app designed to track your
+    progress and motivate your efforts.
+  </p>
+</div>
+
+
+  {/* Buttons */}
+<div className="w-[240px] h-[40px] flex justify-center items-center gap-[17px]">
+  <button className="w-[115px] h-[40px] bg-neutral-900 text-white rounded-md font-medium hover:bg-neutral-800 transition">
+    Get for free
+  </button>
+  <button className="w-[115px] h-[40px] font-medium flex items-center justify-center gap-1 text-gray-800 hover:text-black">
+    Learn more →
+  </button>
+</div>
+
+</div>
+
     </div>
   );
 };

@@ -1,11 +1,11 @@
 import Image from "next/image";
-import logo from "../assets/logo.png";
-import youtube from "../assets/youtube.png";
-import x from "../assets/x.png";
-import music from "../assets/music.png";
-import Vector from "../assets/Vector (1).png";
-import insta from "../assets/insta.png";
-import linkdin from "../assets/linkdin.png";
+import logo from "../public/logo.png";
+import youtube from "../public/youtube.png";
+import x from "../public/x.png";
+import music from "../public/music.png";
+import Vector from "../public/Vector (1).png";
+import insta from "../public/insta.png";
+import linkdin from "../public/linkdin.png";
 
 const Footer = () => {
   return (

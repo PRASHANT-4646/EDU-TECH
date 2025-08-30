@@ -1,10 +1,10 @@
 import Image from "next/image";
-import ProductImage from "../assets/Product Image.png";
-import Pyramid from "../assets/pyramid 1.png";
-import Torus from "../assets/torus 1.png";
-import bell from "../assets/bell.png";
-import lock from "../assets/lock.png";
-import Vector from "../assets/Vector.png";
+import ProductImage from "../public/Product Image.png";
+import Pyramid from "../public/pyramid 1.png";
+import Torus from "../public/torus 1.png";
+import bell from "../public/bell.png";
+import lock from "../public/lock.png";
+import Vector from "../public/Vector.png";
 
 const Product = () => {
   const features = [
@@ -39,7 +39,10 @@ const Product = () => {
 
      <h2 className="text-[3.75rem] leading-tight text-center font-bold max-w-[18ch] text-black">
   A more effective way <br />
-  <span className="text-blue-500">to track progress</span>
+ <span style={{ color: "#001354" }}>
+  to track progress
+</span>
+
 </h2>
 
 
@@ -76,7 +79,7 @@ const Product = () => {
             <Image src={logo} alt={title} width={32} height={32} className="mb-2" />
             <h3 className="font-semibold text-[18px] mb-1">{title}</h3>
             <p className="text-[16px] mb-2 text-[#000000]/70">{description}</p>
-            <button className="text-[#5B6CFF] text-[14px] font-medium underline">
+            <button className=" text-[14px] font-medium ">
               Learn more →
             </button>
           </div>

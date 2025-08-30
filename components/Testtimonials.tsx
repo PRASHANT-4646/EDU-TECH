@@ -1,22 +1,26 @@
 import Image from "next/image";
-import user4 from "../assets/Ellipse 1.png";
-import user7 from "../assets/Ellipse 2.png";
-import user8 from "../assets/Ellipse 3.png";
-import user9 from "../assets/Ellipse 4.png";
-import user6 from "../assets/Ellipse5.png";
-import user5 from "../assets/Ellipse6.png";
-import user2 from "../assets/Ellipse 7.png";
-import user3 from "../assets/Ellipse8.png";
-import user1 from "../assets/Ellipse9.png";
+import user1 from "../public/ellipse1.png"
+import user2 from "../public/ellipse2.png";
+import user3 from "../public/ellipse3.png";
+import user4 from "../public/ellipse 4.png";
+import user5 from "../public/ellipse5.png";
+import user6 from "../public/ellipse6.png";
+import user7 from "../public/ellipse 7.png"
+import user8 from "../public/ellipse 8.png";
+import user9 from "../public/ellipse 9.png";
+
 
 const Testimonials = () => {
   return (
     <div className="bg-gradient-to-b from-[#FFFFFF] to-[#F9FAFB] py-16 px-6 text-center">
       {/* Heading */}
       <p className="text-sm text-gray-500 mb-2">Testimonials</p>
-      <h2 className="text-3xl font-bold text-gray-900 mb-12">
-        What our users say
-      </h2>
+  <h2
+  className="text-3xl font-bold mb-12"
+  style={{ color: "#001354" }}
+>
+  What our users say
+</h2>
 
       {/* Testimonials Grid */}
       <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
